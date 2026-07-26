@@ -42,10 +42,10 @@ val xiaomiSign = providers.gradleProperty("XIAOMI_SIGN")
 val escapedXiaomiSign = xiaomiSign.replace("\\", "\\\\").replace("\"", "\\\"")
 
 val weatherBaseUrl = providers.gradleProperty("WEATHER_BASE_URL")
-    .orElse(localProperties.getProperty("WEATHER_BASE_URL", ""))
+    .orElse(localProperties.getProperty("WEATHER_BASE_URL", "https://api.caiyunapp.com/"))
     .get()
 val alertBaseUrl = providers.gradleProperty("ALERT_BASE_URL")
-    .orElse(localProperties.getProperty("ALERT_BASE_URL", ""))
+    .orElse(localProperties.getProperty("ALERT_BASE_URL", "https://api.caiyunapp.com/"))
     .get()
 
 android {
